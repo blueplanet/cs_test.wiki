@@ -1,1 +1,2 @@
-- [ ] git clone https://gist.github.com/blueplanet/54294828c055ccadeaae
+- [ ] git clone git@github.com:blueplanet/cs_test.git
+- [ ] 
